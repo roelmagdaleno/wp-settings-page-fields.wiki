@@ -63,7 +63,7 @@ Change the HTML output for all registered checkboxes.
 ```php
 <?php
 
-add_filter( 'wp_checkbox_element', 'prefix_change_checkbox_output' );
+add_filter( 'wp_checkbox_element', 'prefix_change_checkbox_output', 10, 2 );
 
 function prefix_change_checkbox_output( string $html, array $settings ) {
    // Manipulate $html variable here...
@@ -85,7 +85,7 @@ Change the HTML output for a specific checkbox element.
 ```php
 <?php
 
-add_filter( 'wp_allow-user_checkbox_element', 'prefix_change_checkbox_output' );
+add_filter( 'wp_allow-user_checkbox_element', 'prefix_change_checkbox_output', 10, 2 );
 
 function prefix_change_checkbox_output( string $html, array $settings ) {
    // Manipulate $html variable here...
