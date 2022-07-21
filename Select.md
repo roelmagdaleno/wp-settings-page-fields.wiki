@@ -77,7 +77,7 @@ Change the HTML output for all registered select elements.
 ```php
 <?php
 
-add_filter( 'wp_select_element', 'prefix_change_select_output' );
+add_filter( 'wp_select_element', 'prefix_change_select_output', 10, 2 );
 
 function prefix_change_select_output( string $html, array $settings ) {
    // Manipulate $html variable here...
@@ -99,7 +99,7 @@ Change the HTML output for a specific select element.
 ```php
 <?php
 
-add_filter( 'wp_animals_select_element', 'prefix_change_select_output' );
+add_filter( 'wp_animals_select_element', 'prefix_change_select_output', 10, 2 );
 
 function prefix_change_select_output( string $html, array $settings ) {
    // Manipulate $html variable here...
