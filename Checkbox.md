@@ -51,7 +51,7 @@ Apply these filters to change the HTML output:
 
 ### `wp_checkbox_element`
 
-Change the HTML output for all registered checkboxes.
+Change the HTML output for all registered checkbox elements.
 
 **Parameters**
 
