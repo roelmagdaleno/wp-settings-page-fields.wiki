@@ -1,5 +1,3 @@
-# WP Settings Page Fields
-
 A package to render form fields in WordPress settings pages.
 
 You might need a settings page with a form and its fields and you have to render the fields every time you create a custom plugin.
