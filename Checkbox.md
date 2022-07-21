@@ -1,5 +1,3 @@
-# Checkbox
-
 Render a `<input type="checkbox" />` element.
 
 ## Settings
