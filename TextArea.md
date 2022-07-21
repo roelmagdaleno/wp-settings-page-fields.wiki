@@ -66,7 +66,7 @@ Change the HTML output for all registered textarea elements.
 ```php
 <?php
 
-add_filter( 'wp_textarea_element', 'prefix_change_textarea_output' );
+add_filter( 'wp_textarea_element', 'prefix_change_textarea_output', 10, 2 );
 
 function prefix_change_textarea_output( string $html, array $settings ) {
    // Manipulate $html variable here...
@@ -88,7 +88,7 @@ Change the HTML output for a specific textarea element.
 ```php
 <?php
 
-add_filter( 'wp_custom-css_textarea_element', 'prefix_change_textarea_output' );
+add_filter( 'wp_custom-css_textarea_element', 'prefix_change_textarea_output', 10, 2 );
 
 function prefix_change_textarea_output( string $html, array $settings ) {
    // Manipulate $html variable here...
