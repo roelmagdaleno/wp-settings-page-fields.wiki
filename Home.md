@@ -1,3 +1,5 @@
+# WP Settings Page Fields
+
 A package to render form fields in WordPress settings pages.
 
 You might need a settings page with a form and its fields and you have to render the fields every time you create a custom plugin.
@@ -66,7 +68,7 @@ Remember to add the `array( $setting, 'print' )` as a callback to render the set
 ### Render
 This is how you can create a form element instance and render the HTML:
 
-#### Using the `render` method:
+#### Using the `render` method
 
 ```php
 <?php
@@ -83,7 +85,7 @@ $text = new Text( 'api-key', $settings, 'rmr_settings' );
 echo $text->render();
 ```
 
-#### Using the `print` method:
+#### Using the `print` method
 
 ```php
 <?php
@@ -100,7 +102,7 @@ $text = new Text( 'api-key', $settings, 'rmr_settings' );
 $text->print();
 ```
 
-#### Using `echo` directly to the instantiated class:
+#### Using `echo` directly to the instantiated class
 
 ```php
 <?php
