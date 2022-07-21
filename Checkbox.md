@@ -6,7 +6,7 @@ The available settings:
 
 - `label` (string): The form element label.
 - `description` (string): The form element description.
-- `attributes` (array): Any HTML attribute.
+- `attributes` (array): Any HTML attribute in key/value format.
 
 ## Usage
 
