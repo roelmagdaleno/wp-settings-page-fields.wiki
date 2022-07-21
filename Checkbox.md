@@ -1,4 +1,4 @@
-Render a `<input type="checkbox" />` element.
+Render an `<input type="checkbox" />` element.
 
 ## Settings
 
