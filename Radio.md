@@ -23,7 +23,7 @@ use Roel\WP\Settings\Elements\Radio;
 
 $settings = array(
     'label'       => 'Animals',
-    'description' => 'Select your favorite animals.',
+    'description' => 'Select your favorite animal.',
     'inputs'      => array(
         'cat' => array( 'label' => 'Cat', 'attributes' => array( 'data-value' => 'another' ) ),
         'dog' => array( 'label' => 'Dog' ),
@@ -42,7 +42,7 @@ use Roel\WP\Settings\Elements\Radio;
 
 $settings = array(
     'label'       => 'Animals',
-    'description' => 'Select your favorite animals.',
+    'description' => 'Select your favorite animal.',
     'inputs'      => array(
         'cat' => array( 'label' => 'Cat', 'attributes' => array( 'data-value' => 'another' ) ),
         'dog' => array( 'label' => 'Dog' ),
