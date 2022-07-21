@@ -77,7 +77,7 @@ Change the HTML output for all registered radio elements.
 ```php
 <?php
 
-add_filter( 'wp_radio_element', 'prefix_change_radio_output' );
+add_filter( 'wp_radio_element', 'prefix_change_radio_output', 10, 2 );
 
 function prefix_change_radio_output( string $html, array $settings ) {
    // Manipulate $html variable here...
@@ -99,7 +99,7 @@ Change the HTML output for a specific radio element.
 ```php
 <?php
 
-add_filter( 'wp_animals_radio_element', 'prefix_change_radio_output' );
+add_filter( 'wp_animals_radio_element', 'prefix_change_radio_output', 10, 2 );
 
 function prefix_change_radio_output( string $html, array $settings ) {
    // Manipulate $html variable here...
