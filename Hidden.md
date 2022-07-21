@@ -53,7 +53,7 @@ Change the HTML output for all registered hidden elements.
 ```php
 <?php
 
-add_filter( 'wp_hidden_element', 'prefix_change_hidden_output' );
+add_filter( 'wp_hidden_element', 'prefix_change_hidden_output', 10, 2 );
 
 function prefix_change_hidden_output( string $html, array $settings ) {
    // Manipulate $html variable here...
@@ -75,7 +75,7 @@ Change the HTML output for a specific hidden element.
 ```php
 <?php
 
-add_filter( 'wp_api-key_hidden_element', 'prefix_change_hidden_output' );
+add_filter( 'wp_api-key_hidden_element', 'prefix_change_hidden_output', 10, 2 );
 
 function prefix_change_hidden_output( string $html, array $settings ) {
    // Manipulate $html variable here...
