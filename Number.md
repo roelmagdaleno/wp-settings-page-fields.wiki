@@ -67,7 +67,7 @@ Change the HTML output for all registered number elements.
 ```php
 <?php
 
-add_filter( 'wp_number_element', 'prefix_change_number_output' );
+add_filter( 'wp_number_element', 'prefix_change_number_output', 10, 2 );
 
 function prefix_change_number_output( string $html, array $settings ) {
    // Manipulate $html variable here...
@@ -89,7 +89,7 @@ Change the HTML output for a specific number element.
 ```php
 <?php
 
-add_filter( 'wp_user-age_number_element', 'prefix_change_number_output' );
+add_filter( 'wp_user-age_number_element', 'prefix_change_number_output', 10, 2 );
 
 function prefix_change_number_output( string $html, array $settings ) {
    // Manipulate $html variable here...
